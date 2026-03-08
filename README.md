@@ -106,7 +106,7 @@ Audit findings ranged from medium to low severity. All identified issues have be
 
 - **Website**: [futbolbrawl.com](https://futbolbrawl.com)
 - **App**: [app.futbolbrawl.com](https://app.futbolbrawl.com)
-- **Whitepaper**: [docs/whitepaper.pdf](docs/whitepaper.pdf)
+- **Whitepaper**: [docs/FutbolBrawl_Whitepaper_v1.pdf](docs/FutbolBrawl_Whitepaper_v1.pdf)
 - **BscScan**: [View contracts on BscScan](https://bscscan.com)
 
 ## License
