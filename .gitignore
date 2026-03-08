@@ -1,0 +1,13 @@
+# Compiler output
+cache/
+out/
+
+# Environment
+.env
+
+# Dependencies
+lib/
+
+# OS
+.DS_Store
+Thumbs.db

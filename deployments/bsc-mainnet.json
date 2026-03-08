@@ -1,0 +1,43 @@
+{
+    "network": "BNB Smart Chain Mainnet",
+    "chainId": 56,
+    "deployedAt": "2026-02-25",
+    "contracts": {
+        "GoalToken": {
+            "address": "0xE0b32D62DE32f2b003DFcb281b12F0aFb402B6Cb",
+            "bscscan": "https://bscscan.com/address/0xE0b32D62DE32f2b003DFcb281b12F0aFb402B6Cb"
+        },
+        "BrawlBank": {
+            "address": "0x78560cF502E070f0C26b53F6B9e20Be80693ea3a",
+            "bscscan": "https://bscscan.com/address/0x78560cF502E070f0C26b53F6B9e20Be80693ea3a"
+        },
+        "BrawlExchange": {
+            "address": "0x5DEBcfFa0511389581229c28CCD915ACD78E2a08",
+            "bscscan": "https://bscscan.com/address/0x5DEBcfFa0511389581229c28CCD915ACD78E2a08"
+        },
+        "BrawlMarketplace": {
+            "address": "0x992f3e58A03011E24716b83B4DA4e82a265EFdb0",
+            "bscscan": "https://bscscan.com/address/0x992f3e58A03011E24716b83B4DA4e82a265EFdb0"
+        },
+        "BrawlPreSale": {
+            "address": "0x766458E37000C28CE2cc46E2065C790a14Fb41E2",
+            "bscscan": "https://bscscan.com/address/0x766458E37000C28CE2cc46E2065C790a14Fb41E2"
+        },
+        "BrawlStadiumKing": {
+            "address": "0xb3f249ae35d62319c60fD7289DB53cDfb2d644dd",
+            "bscscan": "https://bscscan.com/address/0xb3f249ae35d62319c60fD7289DB53cDfb2d644dd"
+        },
+        "BrawlTreasury": {
+            "address": "0x4FAaCf55043b9927248d7BE661b0bF9f8CEa0150",
+            "bscscan": "https://bscscan.com/address/0x4FAaCf55043b9927248d7BE661b0bF9f8CEa0150"
+        },
+        "BrawlUnderground": {
+            "address": "0xFd905A505065c7a27e42d994D87187e4D3E3e885",
+            "bscscan": "https://bscscan.com/address/0xFd905A505065c7a27e42d994D87187e4D3E3e885"
+        },
+        "BrawlItemShop": {
+            "address": "0x8Ceb69adf2C0d3Bf539E901FAb35e7d410535979",
+            "bscscan": "https://bscscan.com/address/0x8Ceb69adf2C0d3Bf539E901FAb35e7d410535979"
+        }
+    }
+}

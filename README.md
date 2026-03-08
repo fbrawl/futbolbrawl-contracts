@@ -22,15 +22,15 @@ All contracts are deployed and verified on **BNB Smart Chain Mainnet**.
 
 | Contract | Address | Verified |
 |----------|---------|----------|
-| GoalToken | `0x_GOAL_TOKEN_ADDRESS` | [BscScan](https://bscscan.com/address/0x_GOAL_TOKEN_ADDRESS) |
-| BrawlBank | `0x_BRAWL_BANK_ADDRESS` | [BscScan](https://bscscan.com/address/0x_BRAWL_BANK_ADDRESS) |
-| BrawlExchange | `0x_BRAWL_EXCHANGE_ADDRESS` | [BscScan](https://bscscan.com/address/0x_BRAWL_EXCHANGE_ADDRESS) |
-| BrawlMarketplace | `0x_BRAWL_MARKETPLACE_ADDRESS` | [BscScan](https://bscscan.com/address/0x_BRAWL_MARKETPLACE_ADDRESS) |
-| BrawlPreSale | `0x_BRAWL_PRESALE_ADDRESS` | [BscScan](https://bscscan.com/address/0x_BRAWL_PRESALE_ADDRESS) |
-| BrawlStadiumKing | `0x_BRAWL_STADIUMKING_ADDRESS` | [BscScan](https://bscscan.com/address/0x_BRAWL_STADIUMKING_ADDRESS) |
-| BrawlTreasury | `0x_BRAWL_TREASURY_ADDRESS` | [BscScan](https://bscscan.com/address/0x_BRAWL_TREASURY_ADDRESS) |
-| BrawlUnderground | `0x_BRAWL_UNDERGROUND_ADDRESS` | [BscScan](https://bscscan.com/address/0x_BRAWL_UNDERGROUND_ADDRESS) |
-| BrawlItemShop | `0x_BRAWL_ITEMSHOP_ADDRESS` | [BscScan](https://bscscan.com/address/0x_BRAWL_ITEMSHOP_ADDRESS) |
+| GoalToken | `0xE0b32D62DE32f2b003DFcb281b12F0aFb402B6Cb` | [BscScan](https://bscscan.com/address/0xE0b32D62DE32f2b003DFcb281b12F0aFb402B6Cb) |
+| BrawlBank | `0x78560cF502E070f0C26b53F6B9e20Be80693ea3a` | [BscScan](https://bscscan.com/address/0x78560cF502E070f0C26b53F6B9e20Be80693ea3a) |
+| BrawlExchange | `0x5DEBcfFa0511389581229c28CCD915ACD78E2a08` | [BscScan](https://bscscan.com/address/0x5DEBcfFa0511389581229c28CCD915ACD78E2a08) |
+| BrawlMarketplace | `0x992f3e58A03011E24716b83B4DA4e82a265EFdb0` | [BscScan](https://bscscan.com/address/0x992f3e58A03011E24716b83B4DA4e82a265EFdb0) |
+| BrawlPreSale | `0x766458E37000C28CE2cc46E2065C790a14Fb41E2` | [BscScan](https://bscscan.com/address/0x766458E37000C28CE2cc46E2065C790a14Fb41E2) |
+| BrawlStadiumKing | `0xb3f249ae35d62319c60fD7289DB53cDfb2d644dd` | [BscScan](https://bscscan.com/address/0xb3f249ae35d62319c60fD7289DB53cDfb2d644dd) |
+| BrawlTreasury | `0x4FAaCf55043b9927248d7BE661b0bF9f8CEa0150` | [BscScan](https://bscscan.com/address/0x4FAaCf55043b9927248d7BE661b0bF9f8CEa0150) |
+| BrawlUnderground | `0xFd905A505065c7a27e42d994D87187e4D3E3e885` | [BscScan](https://bscscan.com/address/0xFd905A505065c7a27e42d994D87187e4D3E3e885) |
+| BrawlItemShop | `0x8Ceb69adf2C0d3Bf539E901FAb35e7d410535979` | [BscScan](https://bscscan.com/address/0x8Ceb69adf2C0d3Bf539E901FAb35e7d410535979) |
 
 ## Features
 
