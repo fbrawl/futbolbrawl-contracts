@@ -1,0 +1,43 @@
+{
+    "network": "BNB Smart Chain Mainnet",
+    "chainId": 56,
+    "deployedAt": "2026-XX-XX",
+    "contracts": {
+        "GoalToken": {
+            "address": "0x_GOAL_TOKEN_ADDRESS",
+            "bscscan": "https://bscscan.com/address/0x_GOAL_TOKEN_ADDRESS"
+        },
+        "BrawlBank": {
+            "address": "0x_BRAWL_BANK_ADDRESS",
+            "bscscan": "https://bscscan.com/address/0x_BRAWL_BANK_ADDRESS"
+        },
+        "BrawlExchange": {
+            "address": "0x_BRAWL_EXCHANGE_ADDRESS",
+            "bscscan": "https://bscscan.com/address/0x_BRAWL_EXCHANGE_ADDRESS"
+        },
+        "BrawlMarketplace": {
+            "address": "0x_BRAWL_MARKETPLACE_ADDRESS",
+            "bscscan": "https://bscscan.com/address/0x_BRAWL_MARKETPLACE_ADDRESS"
+        },
+        "BrawlPreSale": {
+            "address": "0x_BRAWL_PRESALE_ADDRESS",
+            "bscscan": "https://bscscan.com/address/0x_BRAWL_PRESALE_ADDRESS"
+        },
+        "BrawlStadiumKing": {
+            "address": "0x_BRAWL_STADIUMKING_ADDRESS",
+            "bscscan": "https://bscscan.com/address/0x_BRAWL_STADIUMKING_ADDRESS"
+        },
+        "BrawlTreasury": {
+            "address": "0x_BRAWL_TREASURY_ADDRESS",
+            "bscscan": "https://bscscan.com/address/0x_BRAWL_TREASURY_ADDRESS"
+        },
+        "BrawlUnderground": {
+            "address": "0x_BRAWL_UNDERGROUND_ADDRESS",
+            "bscscan": "https://bscscan.com/address/0x_BRAWL_UNDERGROUND_ADDRESS"
+        },
+        "BrawlItemShop": {
+            "address": "0x_BRAWL_ITEMSHOP_ADDRESS",
+            "bscscan": "https://bscscan.com/address/0x_BRAWL_ITEMSHOP_ADDRESS"
+        }
+    }
+}
